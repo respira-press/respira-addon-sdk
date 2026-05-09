@@ -1,0 +1,21 @@
+{
+  "$schema": "https://respira.press/schema/respira-addon-v1.json",
+  "slug": "respira-hello-addon",
+  "name": "Respira Hello (example)",
+  "description": "Minimal example add-on. Registers a single ping tool that returns the current site URL.",
+  "version": "0.1.0",
+  "sdk_version": "1.0.0",
+  "core_compat": ">=7.1.0",
+  "license": {
+    "tier": "free",
+    "bundled_with": [],
+    "purchase_url": null
+  },
+  "author": {
+    "name": "Respira",
+    "url": "https://respira.press",
+    "email": "support@respira.press"
+  },
+  "main": "respira-hello-addon.php",
+  "homepage": "https://respira.press/sdk"
+}
