@@ -13,7 +13,7 @@ WordPress + Respira (core)
 
 ## Why an SDK
 
-Respira's core surface is page-builder-aware editing across 12 builders. Everything else — form-entry analytics, SEO automation, newsletter sync, e-commerce flows — is orthogonal to that surface and shouldn't bloat the core plugin. Add-ons let those surfaces ship as separate, opt-in packages, each with their own:
+Respira's core surface is page-builder-aware editing across 17 builders. Everything else — form-entry analytics, SEO automation, newsletter sync, e-commerce flows — is orthogonal to that surface and shouldn't bloat the core plugin. Add-ons let those surfaces ship as separate, opt-in packages, each with their own:
 
 - Versioning (no need to ship-and-forget with every core release)
 - Licensing (free, paid, or bundled with a Respira plan)
